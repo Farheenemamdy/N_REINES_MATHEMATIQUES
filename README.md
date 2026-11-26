@@ -3,7 +3,7 @@
 Premier livrable : placer **n reines** sur un échiquier n × n sans qu'aucune n'en menace une autre,
 en suivant la démarche du cours : **logique propositionnelle → CNF → solveur SAT**.
 
-Auteur(e) : _à compléter_ · Date de remise : 18 décembre 2026
+Auteure : Emamdy Noor-E-Ayn· Date de remise : 18 décembre 2026
 
 ## Lancer le programme
 
